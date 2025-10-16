@@ -1,0 +1,119 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.wrapper{
+    width: 800px;
+    height: 800px;
+    margin: auto auto;
+    background-color: blue;
+}
+
+.box{
+    display: flex;
+}
+
+.container{
+    width: 100px;
+    height: 100px;
+}
+
+.box > .container:nth-child(odd){
+    background-color: white;
+}
+
+.box > .container:nth-child(even){
+    background-color: black;
+}
+
+.box1{
+    display: flex;
+}
+
+.box1 > .container:nth-child(odd){
+    background-color: black;
+}
+
+.box1 > .container:nth-child(even){
+    background-color: white;
+}
+
+.box2{
+    display: flex;
+}
+
+.box2 > .container:nth-child(odd){
+    background-color: white;
+}
+
+.box2 > .container:nth-child(even){
+    background-color: black;
+}
+
+.box3{
+    display: flex;
+}
+
+.box3 > .container:nth-child(odd){
+    background-color: black;
+}
+
+.box3 > .container:nth-child(even){
+    background-color: white;
+}
+
+.box4{
+    display: flex;
+}
+
+.box4 > .container:nth-child(odd){
+    background-color: white;
+}
+
+.box4 > .container:nth-child(even){
+    background-color: black;
+}
+
+.box5{
+    display: flex;
+}
+
+.box5 > .container:nth-child(odd){
+    background-color: black;
+}
+
+.box5 > .container:nth-child(even){
+    background-color: white;
+}
+
+.box6{
+    display: flex;
+}
+
+.box6 > .container:nth-child(odd){
+    background-color: white;
+}
+
+.box6 > .container:nth-child(even){
+    background-color: black;
+}
+
+.box7{ 
+    display: flex;
+}
+
+.box7 > .container:nth-child(odd){
+background-color: black;
+}
+
+.box7 > .container:nth-child(even){
+    background-color: white;
+}
+
+.container:hover{
+    transition: 1s;
+    background-color: rgb(85, 78, 78);
+    cursor: pointer;
+}
